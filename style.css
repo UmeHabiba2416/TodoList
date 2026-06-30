@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #6e8efb, #a777e3);
+}
+
+.app {
+  background: #fff;
+  width: 100%;
+  max-width: 420px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #333;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+}
+
+#taskInput:focus {
+  border-color: #6e8efb;
+}
+
+#addBtn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #6e8efb;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+#addBtn:hover {
+  background: #5a7af0;
+}
+
+#taskList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+#taskList li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f7f7fb;
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  animation: fadeIn 0.2s ease;
+}
+
+#taskList li .task-text {
+  flex: 1;
+  cursor: pointer;
+  word-break: break-word;
+  padding-right: 10px;
+}
+
+#taskList li.completed .task-text {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.remove-btn {
+  border: none;
+  background: #ff5c5c;
+  color: #fff;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.remove-btn:hover {
+  background: #e84444;
+}
+
+#emptyMsg {
+  text-align: center;
+  color: #999;
+  margin: 10px 0 0;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
